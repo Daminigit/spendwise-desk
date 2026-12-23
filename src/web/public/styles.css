@@ -68,8 +68,8 @@ code, .mono { font-family: var(--mono); font-size: 0.92em; }
 .brand { font-weight: 700; text-decoration: none; color: var(--text); display: flex; align-items: center; gap: 0.4rem; }
 .brand-mark { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 7px; background: var(--primary); color: var(--primary-ink); font-size: 0.9rem; }
 .nav { display: flex; gap: 0.25rem; flex-wrap: wrap; order: 3; width: 100%; overflow-x: auto; }
-.nav a { padding: 0.35rem 0.65rem; border-radius: 6px; text-decoration: none; color: var(--muted); white-space: nowrap; }
-.nav a.active, .nav a:hover { background: var(--primary-soft); color: var(--primary); }
+.nav a:not(.btn) { padding: 0.35rem 0.65rem; border-radius: 6px; text-decoration: none; color: var(--muted); white-space: nowrap; }
+.nav a.active, .nav a:not(.btn):hover { background: var(--primary-soft); color: var(--primary); }
 .nav-public { order: 0; width: auto; margin-left: auto; align-items: center; }
 .user-badge { margin-left: auto; display: flex; align-items: center; gap: 0.5rem; }
 .avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--primary-soft); color: var(--primary); display: grid; place-items: center; font-weight: 600; }
