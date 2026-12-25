@@ -6,11 +6,13 @@
 import { describe, expect, it } from 'vitest';
 import { eq, sql } from 'drizzle-orm';
 import { db } from '../../src/db/index.js';
-import { claims, users } from '../../src/db/schema.js';
+import { assistantEvents, claims, expenses, users } from '../../src/db/schema.js';
 import { DEMO_EMAILS, receiptPdf, seedDemo } from '../../src/db/seed.js';
+import { refreshDemoWeek } from '../../src/db/refresh-demo.js';
+import { runWeeklyLoop, type Theme } from '../../src/pulse/weekly.js';
+import { createTestOrg, hasTestDb } from '../helpers/fixtures.js';
 import { authenticateToken, createToken, revokeToken } from '../../src/domain/tokens.js';
 import { getSpendReport } from '../../src/domain/reports.js';
-import { hasTestDb } from '../helpers/fixtures.js';
 
 describe('receiptPdf', () => {
   it('produces a PDF whose startxref points at the xref table', () => {
@@ -72,5 +74,47 @@ describe.skipIf(!hasTestDb)('seedDemo', () => {
     expect(await authenticateToken(extra.rawToken)).toBeNull();
     const admins = await db.select().from(users).where(eq(users.email, DEMO_EMAILS.admin));
     expect(admins).toHaveLength(1);
+  });
+
+  it('refreshes a stale demo week once, only in the demo org, without deleting anything', async () => {
+    const { orgId } = (await seedDemo({ reset: true, verbose: false }))!;
+    const other = await createTestOrg('not-demo');
+    const count = async (org: string) => {
+      const [r] = await db
+        .select({ n: sql<number>`count(*)::int` })
+        .from(assistantEvents)
+        .where(eq(assistantEvents.orgId, org));
+      return r.n;
+    };
+
+    // Fresh seed: nothing to do.
+    expect(await refreshDemoWeek()).toEqual({ events: 0, claim: false });
+
+    // A month passes.
+    await db
+      .update(assistantEvents)
+      .set({ createdAt: sql`${assistantEvents.createdAt} - interval '30 days'` })
+      .where(eq(assistantEvents.orgId, orgId));
+    await db
+      .update(expenses)
+      .set({ createdAt: sql`${expenses.createdAt} - interval '30 days'`, updatedAt: sql`${expenses.updatedAt} - interval '30 days'` })
+      .where(sql`${expenses.claimId} in (select id from claims where org_id = ${orgId})`);
+    const before = await count(orgId);
+
+    const r = await refreshDemoWeek();
+    expect(r.events).toBeGreaterThan(20);
+    expect(r.claim).toBe(true);
+    expect(await count(orgId)).toBe(before + r.events); // old rows kept
+    expect(await count(other.orgId)).toBe(0);
+
+    // The pulse has its headline theme again, from questions and flagged lines.
+    const run = await runWeeklyLoop(orgId);
+    const gstin = (run.themes as Theme[]).find((t) => t.passageId === 'policy-gstin')!;
+    expect(gstin.questions).toBeGreaterThanOrEqual(5);
+    expect(gstin.repeated).toBe(true);
+    expect(gstin.flags).toBeGreaterThan(0);
+
+    // Running again adds nothing.
+    expect(await refreshDemoWeek()).toEqual({ events: 0, claim: false });
   });
 });

@@ -305,7 +305,7 @@ The Dockerfile works on other hosts (it runs as a non-root user, has a health ch
 - **The model reviewer is a smaller model.** It reads only drafts the code checks let through, can only flag, and is skipped without an AI key. It will miss some unsupported claims; the code checks and the person on the desk are the gate.
 - **Advice guard is a pattern list.** It is backed by the model's own `advice_request` intent and the output check, but a determined new phrasing could still get past the code layer.
 - **Open models on a free tier.** gpt-oss on Groq is fast and free but can be weaker than Claude Opus on Hinglish and on staying within the passages; the code checks catch bad replies, and the evals measure the rest. Free-tier rate limits make the full eval take several minutes.
-- **Demo data is synthetic.** The weekly inputs are seeded, not real user traffic.
+- **Demo data is synthetic.** The weekly inputs are seeded, not real user traffic. On the public demo, when the last 7 days hold fewer than 5 demo questions, the server adds a fresh synthetic week (`src/db/refresh-demo.ts`), so the weekly loop always has something to read; rows are only added, and only in the Acme demo org.
 - **The email is a draft.** Nothing is sent; an admin copies it into their mail client.
 - **Free-tier hosting** sleeps when idle (the first request takes about a minute).
 

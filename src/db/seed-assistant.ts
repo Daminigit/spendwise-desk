@@ -38,7 +38,11 @@ function recentDays(): { weekday: string[]; saturday: string } {
  * This week's draft claim, built through the real createClaim so the policy
  * checks raise real flags: missing GSTIN, over the meals limit, weekend.
  */
-export async function seedRecentClaim(orgId: string, userId: string): Promise<string> {
+export async function seedRecentClaim(
+  orgId: string,
+  userId: string,
+  title = 'Hyderabad vendor visit',
+): Promise<string> {
   const { weekday, saturday } = recentDays();
   const d1 = weekday[0] ?? saturday;
   const d2 = weekday[1] ?? d1;
@@ -46,7 +50,7 @@ export async function seedRecentClaim(orgId: string, userId: string): Promise<st
     userId,
     orgId,
     {
-      title: 'Hyderabad vendor visit',
+      title,
       purpose: 'Vendor audit',
       expenses: [
         {
