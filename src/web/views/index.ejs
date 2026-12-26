@@ -10,6 +10,18 @@
 </section>
 
 <section class="section">
+  <h2>Watch the demo</h2>
+  <video class="demo-video" controls playsinline preload="none" width="1280" height="720"
+         poster="/public/demo-poster.jpg?v=<%= assetVersion %>" aria-label="Spendwise Desk demo video, 73 seconds">
+    <source src="/public/demo.mp4?v=<%= assetVersion %>" type="video/mp4">
+    <track kind="captions" src="/public/demo.vtt?v=<%= assetVersion %>" srclang="en" label="English">
+    <a href="/public/demo.mp4">Download the demo video</a>
+  </video>
+  <p class="muted small">73 seconds, with demo data: logging an expense, asking a policy question, finance review and the weekly pulse.</p>
+  <p class="muted small"><strong>About this prototype:</strong> it runs on open AI models (gpt-oss and Whisper) through Groq's free plan, which has a daily limit. When the limit is reached, a smaller backup model answers, so replies can be slower or less detailed.</p>
+</section>
+
+<section class="section">
   <h2>How it works</h2>
   <ol class="steps">
     <li class="card">
