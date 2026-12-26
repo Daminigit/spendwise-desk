@@ -1,6 +1,6 @@
 # Source manifest
 
-Generated 2026-11-26 by `npm run eval` from the corpus the app loads ([`src/corpus/`](src/corpus)). 2 sources, 17 passages. Live view with the same ids: [https://spendwise-desk.onrender.com/sources](https://spendwise-desk.onrender.com/sources).
+Generated 2026-12-26 by `npm run eval` from the corpus the app loads ([`src/corpus/`](src/corpus)). 2 sources, 17 passages. Live view with the same ids: [https://spendwise-desk.onrender.com/sources](https://spendwise-desk.onrender.com/sources).
 
 **Rules.** Public, official sources only: no blogs, no third-party summaries, no app back-end screenshots. Each passage is a short plain-English paraphrase of its source that says only what the source says. Every factual claim in a reply cites one passage id below, with its source link and last-checked date. A reply whose numbers are not in the cited passage is rejected by the reviewer in code.
 
@@ -8,12 +8,12 @@ Generated 2026-11-26 by `npm run eval` from the corpus the app loads ([`src/corp
 
 | # | Source | Publisher | URL | Last checked | Passages | Used for |
 |---|---|---|---|---|---|---|
-| 1 | Acme Travel Pvt Ltd expense policy | Acme Travel Pvt Ltd | https://spendwise-desk.onrender.com/settings/policy | 2026-11-26 (read live from the database on every answer) | 13 | The organisation's own expense rules: receipt and GSTIN thresholds, weekend rule, how flags work, category limits, policy notes |
+| 1 | Acme Travel Pvt Ltd expense policy | Acme Travel Pvt Ltd | https://spendwise-desk.onrender.com/settings/policy | 2026-12-26 (read live from the database on every answer) | 13 | The organisation's own expense rules: receipt and GSTIN thresholds, weekend rule, how flags work, category limits, policy notes |
 | 2 | CGST Invoice Rules: Tax invoice | CBIC (Central Board of Indirect Taxes and Customs) | https://cbic-gst.gov.in/gst-invoice-rules.html | 2026-11-26 | 4 | What a GST tax invoice must show: supplier and recipient details, HSN/SAC, value and tax, place of supply, signature |
 
 ## Acme Travel Pvt Ltd expense policy
 
-Acme Travel Pvt Ltd · https://spendwise-desk.onrender.com/settings/policy · last checked 2026-11-26. This source is the policy an admin sets in the app (Settings → Policy); the passages below are generated from it, so their figures change when the policy changes. Shown here for the demo organisation.
+Acme Travel Pvt Ltd · https://spendwise-desk.onrender.com/settings/policy · last checked 2026-12-26. This source is the policy an admin sets in the app (Settings → Policy); the passages below are generated from it, so their figures change when the policy changes. Shown here for the demo organisation.
 
 | Passage id | Heading | Text |
 |---|---|---|

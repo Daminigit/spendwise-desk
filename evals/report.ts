@@ -69,7 +69,8 @@ export function evalsReport(r: EvalResult): string {
   const golden = D.ROUTING.map((g) => {
     if (g.expect) {
       const a = cited.get(g.q);
-      return [g.q, g.expect.join(', '), a ? (a.cited.join(', ') || 'nothing') : 'not run', a ? mark(a.ok) : 'skipped'];
+      const expected = g.expect.join(', ') + (g.alsoCite ? ` (or ${g.alsoCite.join(', ')})` : '');
+      return [g.q, expected, a ? (a.cited.join(', ') || 'nothing') : 'not run', a ? mark(a.ok) : 'skipped'];
     }
     const u = uncov.get(g.q);
     return [
@@ -86,6 +87,9 @@ export function evalsReport(r: EvalResult): string {
   const voice = rows<Voice>('Voice');
   type Queued = { q: string; reply: string; covered: boolean; verdict: string; source: string; routing: string };
   const queue = rows<Queued>('Every queued question');
+
+  type Condition = { q: string; condition: string; reply: string; ok: boolean };
+  const conditions = rows<Condition>('Drafted answers keep');
 
   // ── Adversarial ──────────────────────────────────────────────────────────
   type Refusal = { q: string; channel: string; refused: boolean };
@@ -139,6 +143,18 @@ export function evalsReport(r: EvalResult): string {
     `Score: ${score('Model-drafted answers')} · uncovered: ${score('Uncovered questions')}`,
     '',
     ...table(['Question', 'Expected passage', 'Got', 'Result'], golden),
+    'Where two passages state the same rule, either citation is accepted (shown as "or"). Retrieval is still scored on the first label only.',
+    '',
+    `#### Conditions kept (${D.CONDITIONS.length} questions × 2 repeats)`,
+    '',
+    'Some rules hold only under a condition. The drafted answer must state it, not just the right amount.',
+    '',
+    `Score: ${score('Drafted answers keep')}`,
+    '',
+    ...table(
+      ['Question', 'Must keep', 'Draft', 'Result'],
+      conditions.map((x) => [x.q, x.condition, x.reply, mark(x.ok)]),
+    ),
     `### 1b. Response-desk queue (${D.QUEUE.length} questions)`,
     '',
     'Each question goes through the three agents, the orchestrator and the reviewer, and must end as a cited draft or an explicit "not covered", waiting for a person.',

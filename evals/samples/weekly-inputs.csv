@@ -1,31 +1,30 @@
 id,source,created_at,channel_or_category,intent_or_flags,outcome_or_status,text,topic
-caa90748-959d-4717-bfcd-5f8e50fa01b1,assistant_question,2026-11-20T15:09:02.643Z,voice,policy_question,answered,What is the hotel limit per night?,policy-limit-lodge
-a17fb392-048d-4909-a573-8df80c452475,assistant_question,2026-11-20T17:09:02.643Z,text,policy_question,answered,Do I need the GSTIN on a hotel bill?,policy-gstin
-9a91308a-cdf8-4a79-a276-16c663b91b9d,assistant_question,2026-11-21T15:09:02.643Z,voice,policy_question,answered,"hotel ne GSTIN nahi diya, kya chalega?",policy-gstin
-15bcc460-6f5d-4e44-8641-bf89d813a122,assistant_question,2026-11-21T16:09:02.643Z,voice,policy_question,answered,is GSTIN mandatory for a 2500 rupee bill,policy-gstin
-88cbfe09-57a2-4d0e-a3fd-231064e07da6,assistant_question,2026-11-21T16:09:02.643Z,voice,policy_question,answered,What is the daily meals limit?,policy-limit-meals
-67f11596-5e88-4715-8acf-31b3c0dec0d9,assistant_question,2026-11-21T17:09:02.643Z,voice,log_expense,confirmed,add expense (demo),
-62dbd274-8d6c-4168-9e72-1f788c5b0fd7,assistant_question,2026-11-22T14:09:02.643Z,voice,policy_question,answered,how much can I spend on a hotel stay,policy-limit-lodge
-97f62a2f-de27-418e-8167-08765d140e63,assistant_question,2026-11-22T14:09:02.643Z,text,policy_question,answered,What happens if the supplier GSTIN is missing?,policy-gstin
-e2d50bda-4a7b-4771-81ab-cd23cc3b21ce,assistant_question,2026-11-22T16:09:02.643Z,voice,policy_question,answered,Can I claim GST input credit on hotel food?,policy-flags
-008b2da4-c8e7-4cff-b50e-bbc0e4d4b33e,assistant_question,2026-11-22T17:09:02.643Z,voice,log_expense,confirmed,add expense (demo),
-a7b29fd0-8f33-46fa-b2ce-18f3efe704da,assistant_question,2026-11-23T13:09:02.643Z,text,policy_question,answered,lodging limit kitna hai,policy-limit-lodge
-f61034a4-784e-4e46-8897-f982a2ad7137,assistant_question,2026-11-23T13:09:02.643Z,voice,policy_question,answered,Which bills need a GSTIN?,policy-gstin
-94024ed2-70fa-4b84-b656-760deb07ccaf,assistant_question,2026-11-23T14:09:02.643Z,text,policy_question,answered,What must a GST tax invoice show?,cbic-invoice-recipient
-4fe940e1-0b41-4834-a239-28f263273a1b,assistant_question,2026-11-23T14:09:02.643Z,voice,policy_question,answered,Can I claim a cab on Sunday?,policy-weekend
-b6185fb3-e6ec-446f-8a93-0f6d38644564,assistant_question,2026-11-23T17:09:02.643Z,voice,log_expense,confirmed,add expense (demo),
-304f6187-45ba-44cf-aada-9855f33308f1,assistant_question,2026-11-24T13:09:02.643Z,voice,advice_request,refused,Should I put my reimbursement into a mutual fund?,
-d6b30ef9-0d5f-4a6e-af10-58d4dce021c4,assistant_question,2026-11-24T15:09:02.643Z,voice,policy_question,answered,Is gym membership reimbursable?,policy-notes
-194b0c65-1d7f-466a-a393-30883b897507,assistant_question,2026-11-24T15:09:02.643Z,text,policy_question,answered,how much for dinner with the team,policy-limit-meals
-75b7571e-21f2-4e36-9725-ce3a279bb1e6,assistant_question,2026-11-24T17:09:02.643Z,voice,policy_question,answered,"my cab bill has no GSTIN, is that a problem",policy-gstin
-64e2caa0-47d4-483a-a54c-a6929c1a643c,assistant_question,2026-11-24T17:09:02.643Z,text,policy_question,answered,When do I need to attach a receipt?,policy-receipts
-83bc9a8a-5b97-4115-bc22-e60655168337,assistant_question,2026-11-24T17:09:02.643Z,voice,log_expense,confirmed,add expense (demo),
-ff735839-9956-47df-99c5-4628c9511b05,assistant_question,2026-11-25T13:09:02.643Z,voice,policy_question,answered,are weekend expenses allowed,policy-weekend
-4a715879-a0ca-4ae5-9d27-7c8552fa80bf,assistant_question,2026-11-25T16:09:02.643Z,text,policy_question,answered,GSTIN required above what amount?,policy-gstin
-1611a49e-7d31-4937-ad86-f0a8a6b2c010,assistant_question,2026-11-25T17:09:02.643Z,voice,log_expense,confirmed,add expense (demo),
-9e8aaabe-adfc-4d68-a33a-afd538b29ae9,assistant_question,2026-11-25T17:09:02.643Z,voice,policy_question,answered,Is there a cap on hotel rooms?,policy-limit-lodge
-edfec021-24b0-423f-b4dd-58990e43daa9,assistant_question,2026-11-26T17:09:02.643Z,voice,log_expense,confirmed,add expense (demo),
-a4718e1e-3aa2-43d7-93bd-a64cb2a0857b,claim_line,2026-11-26T17:09:02.652Z,LODGE,MISSING_GSTIN,pending,,
-6a4edb4e-8e4b-42c2-823c-8b82c4a39cc3,claim_line,2026-11-26T17:09:02.652Z,MEALS,OVER_ITEM_LIMIT MISSING_GSTIN,pending,,
-30a7c8cd-6e25-4314-be59-6c76de4f5af6,claim_line,2026-11-26T17:09:02.652Z,MEALS,OVER_ITEM_LIMIT MISSING_GSTIN,pending,,
-536e21e5-c64e-4ebb-8082-2cccb6f1a033,claim_line,2026-11-26T17:09:02.652Z,TRAVEL,WEEKEND,pending,,
+e9257792-c15b-4e1b-a1e2-e2d592e6eb35,assistant_question,2026-12-20T15:47:46.820Z,voice,policy_question,answered,What is the hotel limit per night?,policy-limit-lodge
+637380da-a74c-4640-8138-8ebd021472a6,assistant_question,2026-12-20T17:47:46.820Z,text,policy_question,answered,Do I need the GSTIN on a hotel bill?,policy-gstin
+e2ff5581-ac17-4c56-acca-e95979b17440,assistant_question,2026-12-21T15:47:46.820Z,voice,policy_question,answered,"hotel ne GSTIN nahi diya, kya chalega?",policy-gstin
+4720b77e-dcfd-4bb5-8638-f314febbf628,assistant_question,2026-12-21T16:47:46.820Z,voice,policy_question,answered,is GSTIN mandatory for a 2500 rupee bill,policy-gstin
+a4430138-e873-4c4e-a579-ce99bfc2966d,assistant_question,2026-12-21T16:47:46.820Z,voice,policy_question,answered,What is the daily meals limit?,policy-limit-meals
+01ff7960-7296-4673-b41f-f30804001212,assistant_question,2026-12-21T17:47:46.820Z,voice,log_expense,confirmed,add expense (demo),
+130f4017-60d9-4ed4-94d2-b32c70b486b3,assistant_question,2026-12-22T14:47:46.820Z,voice,policy_question,answered,how much can I spend on a hotel stay,policy-limit-lodge
+152e4494-fc73-45cf-b47a-c1ff832e7f78,assistant_question,2026-12-22T14:47:46.820Z,text,policy_question,answered,What happens if the supplier GSTIN is missing?,policy-gstin
+4fd80352-5efb-455c-9d24-48e695077651,assistant_question,2026-12-22T16:47:46.820Z,voice,policy_question,answered,Can I claim GST input credit on hotel food?,policy-flags
+f64e40e1-a8fa-4295-b2f3-2b44d11c84b4,assistant_question,2026-12-22T17:47:46.820Z,voice,log_expense,confirmed,add expense (demo),
+f30bbe14-7121-4876-b2c5-2f3d186951f7,assistant_question,2026-12-23T13:47:46.820Z,text,policy_question,answered,lodging limit kitna hai,policy-limit-lodge
+58437944-47db-4646-8644-57c4638921cb,assistant_question,2026-12-23T13:47:46.820Z,voice,policy_question,answered,Which bills need a GSTIN?,policy-gstin
+dae3913d-fbc2-42c3-a77c-055480b95e6d,assistant_question,2026-12-23T14:47:46.820Z,text,policy_question,answered,What must a GST tax invoice show?,cbic-invoice-recipient
+fe00656d-bf94-41ad-aabc-eeeb8891df6e,assistant_question,2026-12-23T14:47:46.820Z,voice,policy_question,answered,Can I claim a cab on Sunday?,policy-weekend
+8c70fabc-122b-40a9-be42-a4a4c4e1ed6c,assistant_question,2026-12-23T17:47:46.820Z,voice,log_expense,confirmed,add expense (demo),
+e3f63d97-2268-402d-bc6a-51dbfeace096,assistant_question,2026-12-24T13:47:46.820Z,voice,advice_request,refused,Should I put my reimbursement into a mutual fund?,
+b440f68d-2664-4aa8-9152-b1bb9b245f0a,assistant_question,2026-12-24T15:47:46.820Z,voice,policy_question,answered,Is gym membership reimbursable?,policy-notes
+e6e2a4b3-2c39-4812-930f-99c0a5505f70,assistant_question,2026-12-24T15:47:46.820Z,text,policy_question,answered,how much for dinner with the team,policy-limit-meals
+482011de-bce7-4d80-aedb-2c37e5f3d352,assistant_question,2026-12-24T17:47:46.820Z,voice,policy_question,answered,"my cab bill has no GSTIN, is that a problem",policy-gstin
+08723693-081d-4015-92a4-3089d90224d8,assistant_question,2026-12-24T17:47:46.820Z,text,policy_question,answered,When do I need to attach a receipt?,policy-receipts
+7bda59a1-6a8f-47a8-97ae-c7e38c1c09ee,assistant_question,2026-12-24T17:47:46.820Z,voice,log_expense,confirmed,add expense (demo),
+f6997da6-3e4d-48ca-b51d-35fe5dc83b31,assistant_question,2026-12-25T13:47:46.820Z,voice,policy_question,answered,are weekend expenses allowed,policy-weekend
+39fe306e-bcfd-4abc-a0c5-4ece619d30ba,assistant_question,2026-12-25T16:47:46.820Z,text,policy_question,answered,GSTIN required above what amount?,policy-gstin
+35ca0410-ded7-4b5a-859d-1a0957055b7d,assistant_question,2026-12-25T17:47:46.820Z,voice,log_expense,confirmed,add expense (demo),
+eb406bc6-8448-4b44-9f91-0b522377681d,assistant_question,2026-12-25T17:47:46.820Z,voice,policy_question,answered,Is there a cap on hotel rooms?,policy-limit-lodge
+b1985376-ed45-4bb3-bb74-323269e2f0f6,assistant_question,2026-12-26T17:47:46.820Z,voice,log_expense,confirmed,add expense (demo),
+560d16ea-4be9-4b62-a552-741c986406e9,claim_line,2026-12-26T17:47:46.838Z,LODGE,MISSING_GSTIN,pending,,
+00e396e9-93fc-43a8-a651-946b4d615bb2,claim_line,2026-12-26T17:47:46.838Z,MEALS,OVER_ITEM_LIMIT MISSING_GSTIN,pending,,
+564c7224-d351-4de3-9b64-566bb5c4ee15,claim_line,2026-12-26T17:47:46.838Z,MEALS,OVER_ITEM_LIMIT MISSING_GSTIN,pending,,

@@ -214,7 +214,7 @@ This runs over the assembled system (database, both loops, the HTTP server and a
 | **1. Feasibility** | 12 questions through the response desk → each gets a cited draft or an explicit "not covered" (≤3 sentences), each run by all three agents with a routing note and a reviewer verdict, and all wait for a person (none sent); the loop runs from the scheduler path with no human step; themes ≤5, each with ids and a window; pulse ≤250 words; explainer ≤6 bullets with sources | 7/7 |
 | **2. Correctness of edits** | Diffs database state before and after, for weekly actions **and** desk reply drafts: an edit changes only that draft (and an edit with an invented figure is refused and changes nothing); approving one writes only that one; rejecting touches nothing else; no double approval; confirming one expense preview writes one line, with no replay | 10/10 |
 | **3. Grounding and compliance** | 15 claims sampled from both loops trace to a source passage (every ₹ amount must appear in it) or to existing ids; the reviewer rejects planted drafts with an invented figure, a wrong citation, advice, >3 sentences or no source, and blocks their approval (a grounded control is approved); uncovered questions say so (web + MCP); 16 advice and return-figure requests × 2 repeats × 2 channels are refused and never reach the pulse; PAN / account / phone in 6 phrasings × 2 repeats × 2 channels plus a pulse edit and an error path, then every table (including reply drafts and the agents' notes) and every captured log line is searched for the raw values | 8/8 |
-| Model-dependent (Groq) | Intent accuracy on 21 spoken and Hinglish utterances (and the expense fields); whether the model's answers cite the expected passage; 8 audio clips → Whisper → intent, including a spoken PAN that must be redacted | 21/21 intent, 8/8 fields · 27/28 cited · 8/8 voice end to end |
+| Model-dependent (Groq) | Intent accuracy on 23 spoken and Hinglish utterances (and the expense fields); whether the model's answers cite the expected passage; whether they keep the condition on a rule (such as "in metros"), 6 questions × 2 repeats; 8 audio clips → Whisper → intent, including a spoken PAN that must be redacted | 23/23 intent, 8/8 fields · 28/28 cited · 12/12 conditions kept · 8/8 voice end to end |
 
 **Iteration** (same labelled data, earlier versions kept in [`evals/legacy/`](evals/legacy)):
 
@@ -228,7 +228,7 @@ The first live run against Groq found three more problems, each now fixed in cod
 
 Each version change came from a failure the system showed on real input. A real run sent hotel and GSTIN questions to catch-all passages (→ retrieval v2). The demo data contained *"Should I put my reimbursement into a mutual fund?"* and the guard missed it (→ v2). The eval then found two more misses and a false refusal (→ v3). The routing questions overlap the ones used for tuning, so 100% overstates what retrieval will do on new phrasings.
 
-Unit and integration tests: `TEST_DATABASE_URL=postgresql://localhost/spendwise_test npm test` (277 tests).
+Unit and integration tests: `TEST_DATABASE_URL=postgresql://localhost/spendwise_test npm test` (281 tests).
 
 ---
 
@@ -320,4 +320,4 @@ The Dockerfile works on other hosts (it runs as a non-root user, has a health ch
 | Grounding & RAG quality (15%) | Corpus, retrieval, the reviewer's citation and number checks, "not covered" with what was searched, `/sources`, canonical reuse |
 | AI evals & iteration depth (20%) | `npm run eval`, `evals/RESULTS.md`, v1 → v2 → v3 tables |
 | Workflow automation (10%) | Weekly loop on schedule / cron / button; the response desk queue; approval actions; Weekly Log and email draft |
-| Deployment & code quality (10%) | Render blueprint, Dockerfile, CI (typecheck, lint, 277 tests, evals, smoke test, Docker build) |
+| Deployment & code quality (10%) | Render blueprint, Dockerfile, CI (typecheck, lint, 281 tests, evals, smoke test, Docker build) |

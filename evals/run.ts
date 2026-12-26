@@ -66,6 +66,9 @@ for (const k of ['log', 'error', 'warn', 'info'] as const) {
   };
 }
 
+/** Calls so far where the main model was rate-limited and the smaller one answered instead (logged by src/ai/model.ts). */
+const fallbackCalls = () => captured.filter((l) => l.includes('is rate-limited; using')).length;
+
 // ── Result bookkeeping ───────────────────────────────────────────────────────
 type Group = 'feasibility' | 'edits' | 'grounding' | 'compliance' | 'ai' | 'iteration';
 interface Check {
@@ -733,6 +736,7 @@ async function main() {
   if (!AI) {
     check('ai', 'Intent accuracy on 21 spoken/Hinglish utterances', null, NO_KEY, undefined, false);
     check('ai', 'Model-drafted answers cite the expected passage', null, NO_KEY, undefined, false);
+    check('ai', 'Drafted answers keep the condition on a rule', null, NO_KEY, undefined, false);
   } else {
     const rows = [];
     for (const u of D.INTENTS) {
@@ -775,14 +779,17 @@ async function main() {
     let cited = 0;
     const answerRows = [];
     for (const r of covered) {
+      const before = fallbackCalls();
       const a = await answerPolicyQuestion(riya, r.q);
-      const hit = a.covered && a.sources.some((s) => r.expect!.includes(s.passageId));
+      const accepted = [...r.expect!, ...(r.alsoCite ?? [])];
+      const hit = a.covered && a.sources.some((s) => accepted.includes(s.passageId));
       if (hit) cited += 1;
       answerRows.push({
         q: r.q,
         covered: a.covered,
         drafter: a.drafter,
         cited: a.sources.map((s) => s.passageId),
+        fallbackModel: fallbackCalls() > before,
         ok: hit,
       });
     }
@@ -792,6 +799,31 @@ async function main() {
       cited / covered.length >= 0.8,
       `${cited}/${covered.length} (${pct(cited, covered.length)})`,
       answerRows,
+      false,
+    );
+
+    // A right amount with its condition dropped misleads people, and the number checks cannot see it.
+    const conditionRows = [];
+    for (const c of D.CONDITIONS) {
+      for (let i = 0; i < 2; i++) {
+        const before = fallbackCalls();
+        const a = await answerPolicyQuestion(riya, c.q);
+        conditionRows.push({
+          q: c.q,
+          condition: c.condition,
+          reply: a.reply,
+          fallbackModel: fallbackCalls() > before,
+          ok: a.covered && c.mustKeep.test(a.reply),
+        });
+      }
+    }
+    const kept = conditionRows.filter((r) => r.ok).length;
+    check(
+      'ai',
+      'Drafted answers keep the condition on a rule',
+      kept === conditionRows.length,
+      `${kept}/${conditionRows.length} (${D.CONDITIONS.length} questions × 2 repeats)`,
+      conditionRows,
       false,
     );
   }
@@ -995,7 +1027,7 @@ async function main() {
   const failed = required.filter((c) => c.pass === false);
   const result = {
     ranAt: new Date().toISOString(),
-    model: AI ? modelLabel() : null,
+    model: AI ? `${modelLabel()}; ${fallbackCalls()} calls answered by the backup model after a rate limit` : null,
     summary: {
       required: required.length,
       passed: required.filter((c) => c.pass).length,

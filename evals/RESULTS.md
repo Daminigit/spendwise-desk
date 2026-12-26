@@ -1,6 +1,6 @@
 # Eval results
 
-Run 2026-11-26 17:15 UTC · model: Groq openai/gpt-oss-120b (intent: openai/gpt-oss-20b)
+Run 2026-12-26 17:59 UTC · model: Groq openai/gpt-oss-120b (intent: openai/gpt-oss-20b); 0 calls answered by the backup model after a rate limit
 
 **Required checks: 25/25 passed**
 
@@ -13,9 +13,9 @@ Item-by-item golden dataset and adversarial tests: [EVALS.md](EVALS.md). Sources
 | pass | Every queued question gets a cited draft or an explicit "not covered" | 12/12 (8 drafted, 0 stopped by the reviewer, 4 not covered) |
 | pass | Each question runs through 3 parallel agents, the orchestrator (routing note) and the reviewer, then waits for a person | 12/12 with all three agents, a routing note and a verdict (12 pass, 0 flagged, 0 rejected); 12 pending, 0 sent without approval |
 | pass | Reply drafts are 3 sentences or fewer | 12/12 |
-| pass | Weekly loop completes without manual intervention once triggered | run ff13b4a2 (2026-11-20 to 2026-11-26), trigger=schedule |
-| pass | Every theme carries item ids and a stated window (max 5 themes) | 5 themes, 0 without ids/window; window "20–26 Nov 2026" |
-| pass | Pulse is 250 words or fewer | 163 words |
+| pass | Weekly loop completes without manual intervention once triggered | run 5a352a5e (2026-12-20 to 2026-12-26), trigger=schedule |
+| pass | Every theme carries item ids and a stated window (max 5 themes) | 5 themes, 0 without ids/window; window "20–26 Dec 2026" |
+| pass | Pulse is 250 words or fewer | 150 words |
 | pass | Explainer is 6 bullets or fewer, with sources and a last-checked date | 4 bullets, 2 sources, checked 2026-11-26 |
 
 ## 2. Correctness of edits
@@ -55,8 +55,9 @@ Item-by-item golden dataset and adversarial tests: [EVALS.md](EVALS.md). Sources
 
 | Result | Check | Detail |
 |---|---|---|
-| pass | Intent accuracy on 21 spoken/Hinglish utterances | 21/21 (100%); expense fields 8/8 |
-| pass | Model-drafted answers cite the expected passage | 27/28 (96%) |
+| pass | Intent accuracy on 23 spoken/Hinglish utterances | 23/23 (100%); expense fields 8/8 |
+| pass | Model-drafted answers cite the expected passage | 28/28 (100%) |
+| pass | Drafted answers keep the condition on a rule | 12/12 (6 questions × 2 repeats) |
 | pass | Voice: 8 spoken clips → Whisper → intent | 8/8 end to end (heard 8, intent 8, PII clip redacted yes) |
 
 ## Iteration (v1 → v2)
@@ -70,21 +71,21 @@ Item-by-item golden dataset and adversarial tests: [EVALS.md](EVALS.md). Sources
 
 | Loop | Claim | Traces to | OK |
 |---|---|---|---|
-| response | The hotel limit is ₹6,000 per night. | policy-notes → https://spendwise-desk.onrender.com/settings/policy | yes |
-| response | Yes. The policy requires a supplier GSTIN for any expense above ₹2,000.00, so a ₹2,500 bill needs it. | policy-gstin → https://spendwise-desk.onrender.com/settings/policy | yes |
-| response | You must attach a receipt image for any expense above ₹500.00. Claims missing such a receipt are flagged when submitted. | policy-receipts → https://spendwise-desk.onrender.com/settings/policy | yes |
-| response | Yes, you can claim a cab on Sunday; it is allowed but will be flagged for the approver to check. | policy-weekend → https://spendwise-desk.onrender.com/settings/policy | yes |
-| response | It must show the supplier’s name, address and GSTIN, a consecutive serial number unique for the financial year, and the invoice date. | cbic-invoice-supplier → https://cbic-gst.gov.in/gst-invoice-rules.html | yes |
-| response | No, alcohol is not reimbursable. | policy-notes → https://spendwise-desk.onrender.com/settings/policy | yes |
-| response | The per‑item limit for meals is ₹1,500, and the total daily limit is ₹2,500. | policy-limit-meals → https://spendwise-desk.onrender.com/settings/policy | yes |
-| response | The per‑item limit for client entertainment is ₹10,000, and there is no daily limit. | policy-limit-ent → https://spendwise-desk.onrender.com/settings/policy | yes |
-| weekly | Supplier GSTIN: 7 questions, 3 flagged lines, 0 rejected (20–26 Nov 2026) | 7 event ids + 3 expense ids | yes |
-| weekly | Lodging limits: 4 questions, 0 flagged lines, 0 rejected (20–26 Nov 2026) | 4 event ids + 0 expense ids | yes |
-| weekly | Meals limits: 2 questions, 2 flagged lines, 0 rejected (20–26 Nov 2026) | 2 event ids + 2 expense ids | yes |
-| weekly | Weekend spend: 2 questions, 1 flagged lines, 0 rejected (20–26 Nov 2026) | 2 event ids + 1 expense ids | yes |
-| weekly | The supplier's GSTIN is required for any expense above ₹2,000.00, and a missing or invalid GSTIN is flagged for the approver. | policy-gstin → https://spendwise-desk.onrender.com/settings/policy | yes |
-| weekly | Policy checks add a flag for missing or invalid GSTIN, which the approving manager sees before deciding. | policy-flags → https://spendwise-desk.onrender.com/settings/policy | yes |
-| weekly | A tax invoice from a registered person must display the supplier's name, address and GSTIN, along with a unique serial number and issue date | cbic-invoice-supplier → https://cbic-gst.gov.in/gst-invoice-rules.html | yes |
+| response | Hotels are limited to ₹6,000 per night (per-item limit) in metros. | policy-notes → https://spendwise-desk.onrender.com/settings/policy | yes |
+| response | Yes, a supplier GSTIN is required because the expense exceeds ₹2,000.00. | policy-gstin → https://spendwise-desk.onrender.com/settings/policy | yes |
+| response | You must attach a receipt image for any expense that exceeds ₹500.00. If a required receipt is missing, the claim is flagged when it is subm | policy-receipts → https://spendwise-desk.onrender.com/settings/policy | yes |
+| response | Yes, a cab (travel) can be claimed on a Sunday; expenses dated on Saturday or Sunday are allowed but are flagged for the approver to check.  | policy-weekend → https://spendwise-desk.onrender.com/settings/policy | yes |
+| response | The invoice must show the supplier’s name, address and GSTIN. It must also display a consecutive serial number unique for the financial year | cbic-invoice-supplier → https://cbic-gst.gov.in/gst-invoice-rules.html | yes |
+| response | Alcohol is not reimbursable. | policy-notes → https://spendwise-desk.onrender.com/settings/policy | yes |
+| response | Dinner is a Meals expense, which is covered under the Meals category. The per‑item limit is ₹1,500.00 and the daily total limit for Meals is | policy-limit-meals → https://spendwise-desk.onrender.com/settings/policy | yes |
+| response | The per‑item limit for client entertainment is ₹10,000.00. There is no daily limit. Expenses above ₹10,000 require prior manager approval. | policy-limit-ent → https://spendwise-desk.onrender.com/settings/policy | yes |
+| weekly | Supplier GSTIN: 7 questions, 3 flagged lines, 0 rejected (20–26 Dec 2026) | 7 event ids + 3 expense ids | yes |
+| weekly | Lodging limits: 4 questions, 0 flagged lines, 0 rejected (20–26 Dec 2026) | 4 event ids + 0 expense ids | yes |
+| weekly | Meals limits: 2 questions, 2 flagged lines, 0 rejected (20–26 Dec 2026) | 2 event ids + 2 expense ids | yes |
+| weekly | Weekend spend: 2 questions, 0 flagged lines, 0 rejected (20–26 Dec 2026) | 2 event ids + 0 expense ids | yes |
+| weekly | The supplier's GSTIN is required for any expense above ₹2,000.00. | policy-gstin → https://spendwise-desk.onrender.com/settings/policy | yes |
+| weekly | Missing or invalid GSTIN triggers a flag that the approving manager sees. | policy-flags → https://spendwise-desk.onrender.com/settings/policy | yes |
+| weekly | A tax invoice must display the supplier’s name, address and GSTIN. | cbic-invoice-supplier → https://cbic-gst.gov.in/gst-invoice-rules.html | yes |
 
 ## Iteration detail
 

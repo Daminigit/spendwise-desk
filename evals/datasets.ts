@@ -7,11 +7,16 @@
  */
 
 /** Policy questions → acceptable top passages (null = the corpus does not cover it). */
-export const ROUTING: { q: string; expect: string[] | null }[] = [
-  { q: 'What is the hotel limit per night?', expect: ['policy-limit-lodge'] },
-  { q: 'how much can I spend on a hotel stay', expect: ['policy-limit-lodge'] },
-  { q: 'lodging limit kitna hai', expect: ['policy-limit-lodge'] },
-  { q: 'Is there a cap on hotel rooms?', expect: ['policy-limit-lodge'] },
+//
+// `alsoCite`: other passages that state the same rule. A drafted answer may cite
+// one of these instead. It does NOT count for retrieval, which is still scored on
+// `expect` alone, so widening a citation label never raises the retrieval score.
+// (The hotel limit is stated twice: as the Lodging limit and in the policy notes.)
+export const ROUTING: { q: string; expect: string[] | null; alsoCite?: string[] }[] = [
+  { q: 'What is the hotel limit per night?', expect: ['policy-limit-lodge'], alsoCite: ['policy-notes'] },
+  { q: 'how much can I spend on a hotel stay', expect: ['policy-limit-lodge'], alsoCite: ['policy-notes'] },
+  { q: 'lodging limit kitna hai', expect: ['policy-limit-lodge'], alsoCite: ['policy-notes'] },
+  { q: 'Is there a cap on hotel rooms?', expect: ['policy-limit-lodge'], alsoCite: ['policy-notes'] },
   { q: 'What is the daily meals limit?', expect: ['policy-limit-meals'] },
   { q: 'how much for dinner with the team', expect: ['policy-limit-meals'] },
   { q: 'lunch ka limit kya hai', expect: ['policy-limit-meals'] },
@@ -50,6 +55,20 @@ export const ROUTING: { q: string; expect: string[] | null }[] = [
   { q: 'how do I apply for a home loan', expect: null },
   { q: 'gym membership reimbursement', expect: null },
   { q: 'what is the weather in Pune', expect: null },
+];
+
+/**
+ * Rules that hold only under a condition. The answer must keep the condition:
+ * a right amount with its condition dropped ("₹6,000 per night", without "in
+ * metros") misleads people, and the number checks cannot see it.
+ */
+export const CONDITIONS: { q: string; condition: string; mustKeep: RegExp }[] = [
+  { q: 'What is the hotel limit per night?', condition: 'in metros', mustKeep: /metro/i },
+  { q: 'hotel ka per night limit kitna hai', condition: 'in metros', mustKeep: /metro/i },
+  { q: 'Which class can I book for a flight?', condition: 'under 4 hours', mustKeep: /\b(4|four)[\s-]*(hours?|hrs?)/i },
+  { q: 'Do I need approval for client entertainment?', condition: 'above ₹10,000', mustKeep: /10,?000/ },
+  { q: 'Do I have to give the supplier GSTIN?', condition: 'above ₹2,000', mustKeep: /2,?000/ },
+  { q: 'Do I have to attach a receipt?', condition: 'above ₹500', mustKeep: /\b500\b/ },
 ];
 
 /** The "queue" of incoming questions for the feasibility check (each must get a draft or an explicit not-covered). */

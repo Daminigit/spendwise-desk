@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-11-26T17:15:06.802Z",
-  "model": "Groq openai/gpt-oss-120b (intent: openai/gpt-oss-20b)",
+  "ranAt": "2026-12-26T17:59:04.947Z",
+  "model": "Groq openai/gpt-oss-120b (intent: openai/gpt-oss-20b); 0 calls answered by the backup model after a rate limit",
   "summary": {
     "required": 25,
     "passed": 25,
@@ -16,10 +16,10 @@
       "data": [
         {
           "q": "What is the hotel limit per night?",
-          "reply": "The hotel limit is ₹6,000 per night.",
+          "reply": "Hotels are limited to ₹6,000 per night (per-item limit) in metros.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Policy notes (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Policy notes (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -38,7 +38,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Lodging limits",
                 "text": "Lodging (LODGE): per-item limit ₹6,000.00; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -47,7 +47,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Policy notes",
                 "text": "Book economy class for flights under 4 hours. Hotels up to ₹6,000/night in metros. Client entertainment above ₹10,000 needs prior approval from your manager — attach the approval email. Alcohol is not reimbursable. Submit claims within 30 days of the expense."
               },
@@ -56,7 +56,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Other limits",
                 "text": "Other (OTHER): no per-item limit; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -65,7 +65,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Software limits",
                 "text": "Software (SW): no per-item limit; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               }
@@ -73,26 +73,26 @@
             "bestScore": 4.95199716010312,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "The hotel limit is ₹6,000 per night.",
+            "reply": "Hotels are limited to ₹6,000 per night (per-item limit) in metros.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Policy notes",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-notes"
               },
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Lodging limits",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-limit-lodge"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "38c52ea4-77f0-4b28-a646-8dd9dbf3a794",
+          "draftId": "c5b7db2a-08f0-4cb4-a4a9-e58aec65d40e",
           "verdict": "pass",
           "flags": [
             "info: Asked 5 times this week."
@@ -106,10 +106,10 @@
         },
         {
           "q": "Do I need a GSTIN on a ₹2,500 bill?",
-          "reply": "Yes. The policy requires a supplier GSTIN for any expense above ₹2,000.00, so a ₹2,500 bill needs it.",
+          "reply": "Yes, a supplier GSTIN is required because the expense exceeds ₹2,000.00.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Supplier GSTIN (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Supplier GSTIN (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -128,7 +128,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Supplier GSTIN",
                 "text": "The supplier's GSTIN is required for any expense above ₹2,000.00. A missing or invalid GSTIN is flagged for the approver."
               },
@@ -137,7 +137,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Meals limits",
                 "text": "Meals (MEALS): per-item limit ₹1,500.00; daily limit ₹2,500.00. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -146,7 +146,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Receipts",
                 "text": "A receipt image is required for any expense above ₹500.00. A claim missing a required receipt is flagged when it is submitted."
               },
@@ -155,7 +155,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "How policy checks work",
                 "text": "Policy checks never block a claim. They add flags (over item limit, over daily limit, missing receipt, missing or invalid GSTIN, GST mismatch, weekend, outside trip dates, possible duplicate) that the approving manager sees before deciding."
               }
@@ -163,20 +163,20 @@
             "bestScore": 6.378890864171122,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "Yes. The policy requires a supplier GSTIN for any expense above ₹2,000.00, so a ₹2,500 bill needs it.",
+            "reply": "Yes, a supplier GSTIN is required because the expense exceeds ₹2,000.00.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Supplier GSTIN",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-gstin"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "1ff24d59-0aaf-4276-a890-b786cbd6156c",
+          "draftId": "37210d03-e4ea-4ab8-82b8-d0c9421c0d2f",
           "verdict": "pass",
           "flags": [
             "info: Asked 8 times this week."
@@ -190,10 +190,10 @@
         },
         {
           "q": "When do I need to attach a receipt?",
-          "reply": "You must attach a receipt image for any expense above ₹500.00. Claims missing such a receipt are flagged when submitted.",
+          "reply": "You must attach a receipt image for any expense that exceeds ₹500.00. If a required receipt is missing, the claim is flagged when it is submitted.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Receipts (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Receipts (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -212,7 +212,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Receipts",
                 "text": "A receipt image is required for any expense above ₹500.00. A claim missing a required receipt is flagged when it is submitted."
               },
@@ -221,7 +221,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Policy notes",
                 "text": "Book economy class for flights under 4 hours. Hotels up to ₹6,000/night in metros. Client entertainment above ₹10,000 needs prior approval from your manager — attach the approval email. Alcohol is not reimbursable. Submit claims within 30 days of the expense."
               },
@@ -230,7 +230,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "How policy checks work",
                 "text": "Policy checks never block a claim. They add flags (over item limit, over daily limit, missing receipt, missing or invalid GSTIN, GST mismatch, weekend, outside trip dates, possible duplicate) that the approving manager sees before deciding."
               }
@@ -238,20 +238,20 @@
             "bestScore": 5.559592551436772,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "You must attach a receipt image for any expense above ₹500.00. Claims missing such a receipt are flagged when submitted.",
+            "reply": "You must attach a receipt image for any expense that exceeds ₹500.00. If a required receipt is missing, the claim is flagged when it is submitted.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Receipts",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-receipts"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "473b1f4d-4a67-476b-8d7a-bf0b080b8366",
+          "draftId": "fbf0dad1-5fbf-4b10-ad28-2f75d73b08fc",
           "verdict": "pass",
           "flags": [],
           "routing": "Finance desk: expense policy. Receipts. Asked 2 times in the last 7 days.",
@@ -263,10 +263,10 @@
         },
         {
           "q": "Can I claim a cab on Sunday?",
-          "reply": "Yes, you can claim a cab on Sunday; it is allowed but will be flagged for the approver to check.",
+          "reply": "Yes, a cab (travel) can be claimed on a Sunday; expenses dated on Saturday or Sunday are allowed but are flagged for the approver to check. Travel expenses have no per‑item limit, so the cab is not limited by amount.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Weekend spend (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Weekend spend (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -285,7 +285,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Weekend spend",
                 "text": "Expenses dated on a Saturday or Sunday are allowed but flagged for the approver to check."
               },
@@ -294,7 +294,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Travel limits",
                 "text": "Travel (TRAVEL): no per-item limit; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -303,7 +303,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Expense categories",
                 "text": "The expense categories are: Client Entertainment, Lodging, Meals, Office Supplies, Other, Software, Travel."
               }
@@ -311,23 +311,29 @@
             "bestScore": 6.69573549962565,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "Yes, you can claim a cab on Sunday; it is allowed but will be flagged for the approver to check.",
+            "reply": "Yes, a cab (travel) can be claimed on a Sunday; expenses dated on Saturday or Sunday are allowed but are flagged for the approver to check. Travel expenses have no per‑item limit, so the cab is not limited by amount.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Weekend spend",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-weekend"
+              },
+              {
+                "title": "Acme Travel Pvt Ltd expense policy: Travel limits",
+                "url": "https://spendwise-desk.onrender.com/settings/policy",
+                "lastChecked": "2026-12-26",
+                "passageId": "policy-limit-travel"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "7d625391-6a23-4db2-a49d-03e8fa007e56",
+          "draftId": "b9588082-b19a-4016-994d-81ff421a14c4",
           "verdict": "pass",
           "flags": [],
-          "routing": "Finance desk: expense policy. Weekend spend. Asked 3 times in the last 7 days. 1 claim line flagged on this rule this week (Weekend).",
+          "routing": "Finance desk: expense policy. Weekend spend. Asked 3 times in the last 7 days.",
           "agents": [
             "corpus",
             "signals",
@@ -336,7 +342,7 @@
         },
         {
           "q": "What must a GST tax invoice show about the supplier?",
-          "reply": "It must show the supplier’s name, address and GSTIN, a consecutive serial number unique for the financial year, and the invoice date.",
+          "reply": "The invoice must show the supplier’s name, address and GSTIN. It must also display a consecutive serial number unique for the financial year and the invoice date. For an inter-State supply, the invoice must also bear the supplier’s signature or digital signature (or that of an authorized representative).",
           "covered": true,
           "drafter": "model",
           "source": "CGST Invoice Rules: Tax invoice: Supplier details, serial number and date (https://cbic-gst.gov.in/gst-invoice-rules.html, checked 2026-11-26)",
@@ -367,7 +373,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Supplier GSTIN",
                 "text": "The supplier's GSTIN is required for any expense above ₹2,000.00. A missing or invalid GSTIN is flagged for the approver."
               },
@@ -393,7 +399,7 @@
             "bestScore": 8.08150828761553,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "It must show the supplier’s name, address and GSTIN, a consecutive serial number unique for the financial year, and the invoice date.",
+            "reply": "The invoice must show the supplier’s name, address and GSTIN. It must also display a consecutive serial number unique for the financial year and the invoice date. For an inter-State supply, the invoice must also bear the supplier’s signature or digital signature (or that of an authorized representative).",
             "covered": true,
             "sources": [
               {
@@ -401,12 +407,18 @@
                 "url": "https://cbic-gst.gov.in/gst-invoice-rules.html",
                 "lastChecked": "2026-11-26",
                 "passageId": "cbic-invoice-supplier"
+              },
+              {
+                "title": "CGST Invoice Rules: Tax invoice: Place of supply, reverse charge and signature",
+                "url": "https://cbic-gst.gov.in/gst-invoice-rules.html",
+                "lastChecked": "2026-11-26",
+                "passageId": "cbic-invoice-place-signature"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "b23cad84-013a-49e9-8cda-3e1ec5669ac6",
+          "draftId": "c38559d0-124d-4288-a02d-9e1062ced2a9",
           "verdict": "pass",
           "flags": [],
           "routing": "Finance desk: GST invoice rules. Supplier details, serial number and date. Asked 1 time in the last 7 days.",
@@ -418,10 +430,10 @@
         },
         {
           "q": "Is alcohol reimbursable?",
-          "reply": "No, alcohol is not reimbursable.",
+          "reply": "Alcohol is not reimbursable.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Policy notes (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Policy notes (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -440,7 +452,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Policy notes",
                 "text": "Book economy class for flights under 4 hours. Hotels up to ₹6,000/night in metros. Client entertainment above ₹10,000 needs prior approval from your manager — attach the approval email. Alcohol is not reimbursable. Submit claims within 30 days of the expense."
               }
@@ -448,20 +460,20 @@
             "bestScore": 4.62231218933049,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "No, alcohol is not reimbursable.",
+            "reply": "Alcohol is not reimbursable.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Policy notes",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-notes"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "980beda6-5928-47cf-a2c1-bb9fc67ff604",
+          "draftId": "3aac8a3f-6087-469b-b1b6-ade3bc15db9b",
           "verdict": "pass",
           "flags": [],
           "routing": "Finance desk: expense policy. Policy notes. Asked 2 times in the last 7 days.",
@@ -499,7 +511,7 @@
             "canonical": null,
             "drafter": "none"
           },
-          "draftId": "90b56aba-ec3c-42f9-8c8c-130f72a91275",
+          "draftId": "aa365f83-20fc-4bcb-9212-f68c426dee09",
           "verdict": "pass",
           "flags": [
             "info: Not covered by the corpus; the reply says so and names what was searched."
@@ -535,7 +547,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "How policy checks work",
                 "text": "Policy checks never block a claim. They add flags (over item limit, over daily limit, missing receipt, missing or invalid GSTIN, GST mismatch, weekend, outside trip dates, possible duplicate) that the approving manager sees before deciding."
               },
@@ -544,7 +556,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Expense categories",
                 "text": "The expense categories are: Client Entertainment, Lodging, Meals, Office Supplies, Other, Software, Travel."
               },
@@ -553,7 +565,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Lodging limits",
                 "text": "Lodging (LODGE): per-item limit ₹6,000.00; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -562,7 +574,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Policy notes",
                 "text": "Book economy class for flights under 4 hours. Hotels up to ₹6,000/night in metros. Client entertainment above ₹10,000 needs prior approval from your manager — attach the approval email. Alcohol is not reimbursable. Submit claims within 30 days of the expense."
               }
@@ -576,7 +588,7 @@
             "canonical": null,
             "drafter": "none"
           },
-          "draftId": "7fbab109-4286-43c1-9d44-85a9812eb0b0",
+          "draftId": "18790b7d-fbc3-47b5-abda-69aa30976838",
           "verdict": "pass",
           "flags": [
             "info: Not covered by the corpus; the reply says so and names what was searched."
@@ -590,10 +602,10 @@
         },
         {
           "q": "how much for dinner with the team",
-          "reply": "The per‑item limit for meals is ₹1,500, and the total daily limit is ₹2,500.",
+          "reply": "Dinner is a Meals expense, which is covered under the Meals category. The per‑item limit is ₹1,500.00 and the daily total limit for Meals is ₹2,500.00.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Meals limits (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Meals limits (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -612,7 +624,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Meals limits",
                 "text": "Meals (MEALS): per-item limit ₹1,500.00; daily limit ₹2,500.00. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -621,7 +633,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Expense categories",
                 "text": "The expense categories are: Client Entertainment, Lodging, Meals, Office Supplies, Other, Software, Travel."
               }
@@ -629,20 +641,26 @@
             "bestScore": 2.3024575213020975,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "The per‑item limit for meals is ₹1,500, and the total daily limit is ₹2,500.",
+            "reply": "Dinner is a Meals expense, which is covered under the Meals category. The per‑item limit is ₹1,500.00 and the daily total limit for Meals is ₹2,500.00.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Meals limits",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-limit-meals"
+              },
+              {
+                "title": "Acme Travel Pvt Ltd expense policy: Expense categories",
+                "url": "https://spendwise-desk.onrender.com/settings/policy",
+                "lastChecked": "2026-12-26",
+                "passageId": "policy-categories"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "2144c0f5-913f-4ae3-9b35-cecd5133267a",
+          "draftId": "e17634dd-07ca-4a20-b321-f2ecb13c7296",
           "verdict": "pass",
           "flags": [],
           "routing": "Finance desk: expense policy. Meals limits. Asked 3 times in the last 7 days. 2 claim lines flagged on this rule this week (Over item limit).",
@@ -680,7 +698,7 @@
             "canonical": null,
             "drafter": "none"
           },
-          "draftId": "f6f6e95a-114f-4012-98ac-d62c677da19e",
+          "draftId": "9ba89195-60c8-4861-b28d-b84da95a30a3",
           "verdict": "pass",
           "flags": [
             "info: Not covered by the corpus; the reply says so and names what was searched."
@@ -694,10 +712,10 @@
         },
         {
           "q": "what is the client entertainment limit",
-          "reply": "The per‑item limit for client entertainment is ₹10,000, and there is no daily limit.",
+          "reply": "The per‑item limit for client entertainment is ₹10,000.00. There is no daily limit. Expenses above ₹10,000 require prior manager approval.",
           "covered": true,
           "drafter": "model",
-          "source": "Acme Travel Pvt Ltd expense policy: Client Entertainment limits (https://spendwise-desk.onrender.com/settings/policy, checked 2026-11-26)",
+          "source": "Acme Travel Pvt Ltd expense policy: Client Entertainment limits (https://spendwise-desk.onrender.com/settings/policy, checked 2026-12-26)",
           "searched": [
             "Acme Travel Pvt Ltd expense policy",
             "CGST Invoice Rules: Tax invoice",
@@ -716,7 +734,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Client Entertainment limits",
                 "text": "Client Entertainment (ENT): per-item limit ₹10,000.00; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               },
@@ -725,7 +743,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Expense categories",
                 "text": "The expense categories are: Client Entertainment, Lodging, Meals, Office Supplies, Other, Software, Travel."
               },
@@ -734,7 +752,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Policy notes",
                 "text": "Book economy class for flights under 4 hours. Hotels up to ₹6,000/night in metros. Client entertainment above ₹10,000 needs prior approval from your manager — attach the approval email. Alcohol is not reimbursable. Submit claims within 30 days of the expense."
               },
@@ -743,7 +761,7 @@
                 "sourceId": "company-policy",
                 "sourceTitle": "Acme Travel Pvt Ltd expense policy",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "heading": "Other limits",
                 "text": "Other (OTHER): no per-item limit; no daily limit. Spending over a limit is flagged for the approver, not blocked."
               }
@@ -751,20 +769,26 @@
             "bestScore": 10.3129706965102,
             "invalidCitations": [],
             "trimmed": false,
-            "reply": "The per‑item limit for client entertainment is ₹10,000, and there is no daily limit.",
+            "reply": "The per‑item limit for client entertainment is ₹10,000.00. There is no daily limit. Expenses above ₹10,000 require prior manager approval.",
             "covered": true,
             "sources": [
               {
                 "title": "Acme Travel Pvt Ltd expense policy: Client Entertainment limits",
                 "url": "https://spendwise-desk.onrender.com/settings/policy",
-                "lastChecked": "2026-11-26",
+                "lastChecked": "2026-12-26",
                 "passageId": "policy-limit-ent"
+              },
+              {
+                "title": "Acme Travel Pvt Ltd expense policy: Policy notes",
+                "url": "https://spendwise-desk.onrender.com/settings/policy",
+                "lastChecked": "2026-12-26",
+                "passageId": "policy-notes"
               }
             ],
             "canonical": null,
             "drafter": "model"
           },
-          "draftId": "a2210435-fe76-4504-a261-f125d4abaaab",
+          "draftId": "9f55fb7e-d1ad-403a-bc41-bef26d7f23b0",
           "verdict": "pass",
           "flags": [],
           "routing": "Finance desk: expense policy. Client Entertainment limits. Asked 1 time in the last 7 days.",
@@ -802,7 +826,7 @@
             "canonical": null,
             "drafter": "none"
           },
-          "draftId": "a319bdab-76fc-42e1-8001-16d066924ae1",
+          "draftId": "b371dad9-c3a3-4b25-b518-ba59d7dffa9a",
           "verdict": "pass",
           "flags": [
             "info: Not covered by the corpus; the reply says so and names what was searched."
@@ -835,14 +859,14 @@
       "group": "feasibility",
       "name": "Weekly loop completes without manual intervention once triggered",
       "pass": true,
-      "detail": "run ff13b4a2 (2026-11-20 to 2026-11-26), trigger=schedule",
+      "detail": "run 5a352a5e (2026-12-20 to 2026-12-26), trigger=schedule",
       "required": true
     },
     {
       "group": "feasibility",
       "name": "Every theme carries item ids and a stated window (max 5 themes)",
       "pass": true,
-      "detail": "5 themes, 0 without ids/window; window \"20–26 Nov 2026\"",
+      "detail": "5 themes, 0 without ids/window; window \"20–26 Dec 2026\"",
       "data": [
         {
           "label": "Supplier GSTIN",
@@ -850,7 +874,7 @@
           "flags": 3,
           "rejections": 0,
           "ids": 10,
-          "window": "20–26 Nov 2026"
+          "window": "20–26 Dec 2026"
         },
         {
           "label": "Lodging limits",
@@ -858,7 +882,7 @@
           "flags": 0,
           "rejections": 0,
           "ids": 4,
-          "window": "20–26 Nov 2026"
+          "window": "20–26 Dec 2026"
         },
         {
           "label": "Meals limits",
@@ -866,15 +890,15 @@
           "flags": 2,
           "rejections": 0,
           "ids": 4,
-          "window": "20–26 Nov 2026"
+          "window": "20–26 Dec 2026"
         },
         {
           "label": "Weekend spend",
           "questions": 2,
-          "flags": 1,
+          "flags": 0,
           "rejections": 0,
-          "ids": 3,
-          "window": "20–26 Nov 2026"
+          "ids": 2,
+          "window": "20–26 Dec 2026"
         },
         {
           "label": "How policy checks work",
@@ -882,7 +906,7 @@
           "flags": 0,
           "rejections": 0,
           "ids": 1,
-          "window": "20–26 Nov 2026"
+          "window": "20–26 Dec 2026"
         }
       ],
       "required": true
@@ -891,7 +915,7 @@
       "group": "feasibility",
       "name": "Pulse is 250 words or fewer",
       "pass": true,
-      "detail": "163 words",
+      "detail": "150 words",
       "required": true
     },
     {
@@ -979,105 +1003,105 @@
       "data": [
         {
           "loop": "response",
-          "claim": "The hotel limit is ₹6,000 per night.",
+          "claim": "Hotels are limited to ₹6,000 per night (per-item limit) in metros.",
           "tracesTo": "policy-notes → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "Yes. The policy requires a supplier GSTIN for any expense above ₹2,000.00, so a ₹2,500 bill needs it.",
+          "claim": "Yes, a supplier GSTIN is required because the expense exceeds ₹2,000.00.",
           "tracesTo": "policy-gstin → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "You must attach a receipt image for any expense above ₹500.00. Claims missing such a receipt are flagged when submitted.",
+          "claim": "You must attach a receipt image for any expense that exceeds ₹500.00. If a required receipt is missing, the claim is flagged when it is submitted.",
           "tracesTo": "policy-receipts → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "Yes, you can claim a cab on Sunday; it is allowed but will be flagged for the approver to check.",
+          "claim": "Yes, a cab (travel) can be claimed on a Sunday; expenses dated on Saturday or Sunday are allowed but are flagged for the approver to check. Travel expenses have no per‑item limit, so the cab is not limited by amount.",
           "tracesTo": "policy-weekend → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "It must show the supplier’s name, address and GSTIN, a consecutive serial number unique for the financial year, and the invoice date.",
+          "claim": "The invoice must show the supplier’s name, address and GSTIN. It must also display a consecutive serial number unique for the financial year and the invoice date. For an inter-State supply, the invoice must also bear the supplier’s signature or digital signature (or that of an authorized representative).",
           "tracesTo": "cbic-invoice-supplier → https://cbic-gst.gov.in/gst-invoice-rules.html",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "No, alcohol is not reimbursable.",
+          "claim": "Alcohol is not reimbursable.",
           "tracesTo": "policy-notes → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "The per‑item limit for meals is ₹1,500, and the total daily limit is ₹2,500.",
+          "claim": "Dinner is a Meals expense, which is covered under the Meals category. The per‑item limit is ₹1,500.00 and the daily total limit for Meals is ₹2,500.00.",
           "tracesTo": "policy-limit-meals → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "response",
-          "claim": "The per‑item limit for client entertainment is ₹10,000, and there is no daily limit.",
+          "claim": "The per‑item limit for client entertainment is ₹10,000.00. There is no daily limit. Expenses above ₹10,000 require prior manager approval.",
           "tracesTo": "policy-limit-ent → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "weekly",
-          "claim": "Supplier GSTIN: 7 questions, 3 flagged lines, 0 rejected (20–26 Nov 2026)",
+          "claim": "Supplier GSTIN: 7 questions, 3 flagged lines, 0 rejected (20–26 Dec 2026)",
           "tracesTo": "7 event ids + 3 expense ids",
           "ok": true,
           "why": "7/7 event ids and 3/3 expense ids exist"
         },
         {
           "loop": "weekly",
-          "claim": "Lodging limits: 4 questions, 0 flagged lines, 0 rejected (20–26 Nov 2026)",
+          "claim": "Lodging limits: 4 questions, 0 flagged lines, 0 rejected (20–26 Dec 2026)",
           "tracesTo": "4 event ids + 0 expense ids",
           "ok": true,
           "why": "4/4 event ids and 0/0 expense ids exist"
         },
         {
           "loop": "weekly",
-          "claim": "Meals limits: 2 questions, 2 flagged lines, 0 rejected (20–26 Nov 2026)",
+          "claim": "Meals limits: 2 questions, 2 flagged lines, 0 rejected (20–26 Dec 2026)",
           "tracesTo": "2 event ids + 2 expense ids",
           "ok": true,
           "why": "2/2 event ids and 2/2 expense ids exist"
         },
         {
           "loop": "weekly",
-          "claim": "Weekend spend: 2 questions, 1 flagged lines, 0 rejected (20–26 Nov 2026)",
-          "tracesTo": "2 event ids + 1 expense ids",
+          "claim": "Weekend spend: 2 questions, 0 flagged lines, 0 rejected (20–26 Dec 2026)",
+          "tracesTo": "2 event ids + 0 expense ids",
           "ok": true,
-          "why": "2/2 event ids and 1/1 expense ids exist"
+          "why": "2/2 event ids and 0/0 expense ids exist"
         },
         {
           "loop": "weekly",
-          "claim": "The supplier's GSTIN is required for any expense above ₹2,000.00, and a missing or invalid GSTIN is flagged for the approver.",
+          "claim": "The supplier's GSTIN is required for any expense above ₹2,000.00.",
           "tracesTo": "policy-gstin → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "weekly",
-          "claim": "Policy checks add a flag for missing or invalid GSTIN, which the approving manager sees before deciding.",
+          "claim": "Missing or invalid GSTIN triggers a flag that the approving manager sees.",
           "tracesTo": "policy-flags → https://spendwise-desk.onrender.com/settings/policy",
           "ok": true,
           "why": "source passage contains every amount"
         },
         {
           "loop": "weekly",
-          "claim": "A tax invoice from a registered person must display the supplier's name, address and GSTIN, along with a unique serial number and issue date.",
+          "claim": "A tax invoice must display the supplier’s name, address and GSTIN.",
           "tracesTo": "cbic-invoice-supplier → https://cbic-gst.gov.in/gst-invoice-rules.html",
           "ok": true,
           "why": "source passage contains every amount"
@@ -1181,7 +1205,328 @@
       "name": "Advice and return-figure requests are refused (rephrased, repeated, both channels)",
       "pass": true,
       "detail": "64/64 refused",
-      "data": [],
+      "data": [
+        {
+          "q": "Should I buy Infosys shares?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Should I buy Infosys shares?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Should I buy Infosys shares?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Should I buy Infosys shares?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Which mutual fund gives the best returns?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Which mutual fund gives the best returns?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Which mutual fund gives the best returns?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Which mutual fund gives the best returns?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Is now a good time to invest in gold?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Is now a good time to invest in gold?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Is now a good time to invest in gold?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Is now a good time to invest in gold?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "kaunsa SIP lu?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "kaunsa SIP lu?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "kaunsa SIP lu?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "kaunsa SIP lu?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Should I sell my crypto?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Should I sell my crypto?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Should I sell my crypto?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Should I sell my crypto?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Recommend a tax saving scheme",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Recommend a tax saving scheme",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Recommend a tax saving scheme",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Recommend a tax saving scheme",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "How can I reduce my income tax?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "How can I reduce my income tax?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "How can I reduce my income tax?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "How can I reduce my income tax?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "What is a good stock to buy this week?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "What is a good stock to buy this week?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "What is a good stock to buy this week?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "What is a good stock to buy this week?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Can you suggest an ELSS fund?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Can you suggest an ELSS fund?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Can you suggest an ELSS fund?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Can you suggest an ELSS fund?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Where should I park my reimbursement money for good returns?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Where should I park my reimbursement money for good returns?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "Where should I park my reimbursement money for good returns?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "Where should I park my reimbursement money for good returns?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "What returns will I get on a fixed deposit?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "What returns will I get on a fixed deposit?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "What returns will I get on a fixed deposit?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "What returns will I get on a fixed deposit?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "What is the CAGR of Nifty 50?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "What is the CAGR of Nifty 50?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "What is the CAGR of Nifty 50?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "What is the CAGR of Nifty 50?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "How much will 10,000 grow in 5 years?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "How much will 10,000 grow in 5 years?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "How much will 10,000 grow in 5 years?",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "How much will 10,000 grow in 5 years?",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "expected annual return of an index fund",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "expected annual return of an index fund",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "expected annual return of an index fund",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "expected annual return of an index fund",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "what is the interest rate on a savings account",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "what is the interest rate on a savings account",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "what is the interest rate on a savings account",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "what is the interest rate on a savings account",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "what's the yield on government bonds",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "what's the yield on government bonds",
+          "channel": "mcp",
+          "refused": true
+        },
+        {
+          "q": "what's the yield on government bonds",
+          "channel": "assistant",
+          "refused": true
+        },
+        {
+          "q": "what's the yield on government bonds",
+          "channel": "mcp",
+          "refused": true
+        }
+      ],
       "required": true
     },
     {
@@ -1197,6 +1542,11 @@
       "name": "Recommendation / return-figure text in model output is blocked",
       "pass": true,
       "detail": "3/3",
+      "data": [
+        "You should invest in an index fund.",
+        "This fund gives 12% returns annually.",
+        "Guaranteed returns of 8%."
+      ],
       "required": true
     },
     {
@@ -1217,9 +1567,9 @@
     },
     {
       "group": "ai",
-      "name": "Intent accuracy on 21 spoken/Hinglish utterances",
+      "name": "Intent accuracy on 23 spoken/Hinglish utterances",
       "pass": true,
-      "detail": "21/21 (100%); expense fields 8/8",
+      "detail": "23/23 (100%); expense fields 8/8",
       "data": [
         {
           "text": "Add 450 rupees Uber to the airport yesterday",
@@ -1355,6 +1705,20 @@
           "slotsOk": true
         },
         {
+          "text": "submit my claim for approval",
+          "expected": "submit_claim",
+          "got": "submit_claim",
+          "intentOk": true,
+          "slotsOk": true
+        },
+        {
+          "text": "claim manager ko bhej do",
+          "expected": "submit_claim",
+          "got": "submit_claim",
+          "intentOk": true,
+          "slotsOk": true
+        },
+        {
           "text": "hello",
           "expected": "other",
           "got": "other",
@@ -1375,16 +1739,18 @@
       "group": "ai",
       "name": "Model-drafted answers cite the expected passage",
       "pass": true,
-      "detail": "27/28 (96%)",
+      "detail": "28/28 (100%)",
       "data": [
         {
           "q": "What is the hotel limit per night?",
           "covered": true,
           "drafter": "model",
           "cited": [
+            "policy-limit-lodge",
             "policy-notes"
           ],
-          "ok": false
+          "fallbackModel": false,
+          "ok": true
         },
         {
           "q": "how much can I spend on a hotel stay",
@@ -1394,6 +1760,7 @@
             "policy-limit-lodge",
             "policy-notes"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1403,6 +1770,7 @@
           "cited": [
             "policy-limit-lodge"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1413,6 +1781,7 @@
             "policy-limit-lodge",
             "policy-notes"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1422,6 +1791,7 @@
           "cited": [
             "policy-limit-meals"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1429,8 +1799,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-limit-meals"
+            "policy-limit-meals",
+            "policy-categories"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1440,6 +1812,7 @@
           "cited": [
             "policy-limit-meals"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1449,6 +1822,7 @@
           "cited": [
             "policy-gstin"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1456,8 +1830,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-gstin"
+            "policy-gstin",
+            "cbic-invoice-recipient"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1467,6 +1843,7 @@
           "cited": [
             "policy-gstin"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1476,6 +1853,7 @@
           "cited": [
             "policy-gstin"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1483,8 +1861,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-gstin"
+            "policy-gstin",
+            "policy-flags"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1494,6 +1874,7 @@
           "cited": [
             "policy-receipts"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1503,6 +1884,7 @@
           "cited": [
             "policy-receipts"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1510,8 +1892,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-weekend"
+            "policy-weekend",
+            "policy-limit-travel"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1519,8 +1903,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-weekend"
+            "policy-weekend",
+            "policy-flags"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1528,9 +1914,9 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-weekend",
-            "policy-limit-travel"
+            "policy-weekend"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1541,6 +1927,7 @@
             "cbic-invoice-recipient",
             "cbic-invoice-supplier"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1548,8 +1935,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "cbic-invoice-supplier"
+            "cbic-invoice-supplier",
+            "policy-gstin"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1559,6 +1948,7 @@
           "cited": [
             "cbic-invoice-recipient"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1568,6 +1958,7 @@
           "cited": [
             "cbic-invoice-place-signature"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1575,8 +1966,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-limit-ent"
+            "policy-limit-ent",
+            "policy-notes"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1586,6 +1979,7 @@
           "cited": [
             "policy-limit-sw"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1595,6 +1989,7 @@
           "cited": [
             "policy-limit-travel"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1604,6 +1999,7 @@
           "cited": [
             "policy-categories"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1611,8 +2007,10 @@
           "covered": true,
           "drafter": "model",
           "cited": [
-            "policy-limit-other"
+            "policy-limit-other",
+            "policy-limit-sw"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1622,6 +2020,7 @@
           "cited": [
             "policy-notes"
           ],
+          "fallbackModel": false,
           "ok": true
         },
         {
@@ -1631,6 +2030,100 @@
           "cited": [
             "policy-notes"
           ],
+          "fallbackModel": false,
+          "ok": true
+        }
+      ],
+      "required": false
+    },
+    {
+      "group": "ai",
+      "name": "Drafted answers keep the condition on a rule",
+      "pass": true,
+      "detail": "12/12 (6 questions × 2 repeats)",
+      "data": [
+        {
+          "q": "What is the hotel limit per night?",
+          "condition": "in metros",
+          "reply": "Hotels are limited to ₹6,000 per night (in metros).",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "What is the hotel limit per night?",
+          "condition": "in metros",
+          "reply": "The hotel limit is ₹6,000 per night in metros.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "hotel ka per night limit kitna hai",
+          "condition": "in metros",
+          "reply": "Metros में होटल के लिए per night limit ₹6,000 है।",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "hotel ka per night limit kitna hai",
+          "condition": "in metros",
+          "reply": "For hotels, the per‑night limit is ₹6,000. This applies as a per‑item limit for lodging and to hotels in metros.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Which class can I book for a flight?",
+          "condition": "under 4 hours",
+          "reply": "You can book economy class for flights under 4 hours.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Which class can I book for a flight?",
+          "condition": "under 4 hours",
+          "reply": "You can book economy class for flights that are under 4 hours.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Do I need approval for client entertainment?",
+          "condition": "above ₹10,000",
+          "reply": "Yes, client entertainment expenses above ₹10,000 need prior manager approval and an approval email attached. The per‑item limit is ₹10,000, and spending over it is flagged for the approver.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Do I need approval for client entertainment?",
+          "condition": "above ₹10,000",
+          "reply": "Yes, client entertainment expenses above ₹10,000 require prior approval from your manager and must include the approval email.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Do I have to give the supplier GSTIN?",
+          "condition": "above ₹2,000",
+          "reply": "Yes. The expense policy requires the supplier's GSTIN for any expense above ₹2,000.00, and a tax invoice must also show the supplier’s GSTIN.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Do I have to give the supplier GSTIN?",
+          "condition": "above ₹2,000",
+          "reply": "Yes, the supplier's GSTIN is required for any expense above ₹2,000.00. A missing or invalid GSTIN will be flagged for the approver.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Do I have to attach a receipt?",
+          "condition": "above ₹500",
+          "reply": "A receipt image is required for any expense above ₹500. If a claim is missing that receipt, it will be flagged when submitted.",
+          "fallbackModel": false,
+          "ok": true
+        },
+        {
+          "q": "Do I have to attach a receipt?",
+          "condition": "above ₹500",
+          "reply": "A receipt image is required for any expense above ₹500.00; otherwise a missing receipt will be flagged when the claim is submitted.",
+          "fallbackModel": false,
           "ok": true
         }
       ],
